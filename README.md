@@ -1,13 +1,13 @@
 # Hola, soy Jorge Polo Cervero 👋
 
-**Datos e IA para industria y deporte** · Valladolid, España
+**Analista de datos en formación** · Máster en Inteligencia Artificial y Big Data · Análisis de datos con Python y SQL (en formación) · Valladolid, España
 
 ## About me
 
 - 🎓 Cursando el **Máster en IA y Big Data** (Cámara de Valladolid), con trabajo en equipo con GitHub y metodologías ágiles.
 - 🐍 Refuerzo **Python** a diario y construyo mi base en datos e IA paso a paso.
 - 🏃‍♂️ **TAFAD** y entrenador de trail running: finisher de **4 Ironman** y **8 ultratrails**. El deporte es mi segunda vía profesional: datos aplicados al rendimiento.
-- 🔎 Busco **prácticas y empleo junior de datos e IA** (industria y deporte) y oportunidades como entrenador.
+- 🔎 Busco **prácticas y proyectos de datos e IA** (industria y deporte) en **Valladolid o en remoto**, en horario de **mañanas**, y oportunidades como entrenador.
 
 ## Actualmente / Currently learning
 
